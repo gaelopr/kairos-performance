@@ -1,0 +1,776 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy: #111113;
+  --color-ivory: #F4F4F5;
+  --color-graphite: #D4D4D8;
+  --color-teal-muted: #2CC295;
+  --color-teal-deep: #0D7A5F;
+  --color-gray-soft: #8E8E98;
+  --color-amber-accent: #E6B86A;
+  --color-amber-deep: #9A6F28;
+}
+
+/* Semantic Design Tokens: Warm Stone Light (:root) & Carbon Dark (.dark) + Botanical Nature Themes */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --pe-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --pe-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --pe-ease-organic: cubic-bezier(0.37, 0, 0.63, 1);
+  --pe-ease-spring: cubic-bezier(0.22, 1.25, 0.36, 1);
+  --pe-canvas: #F8F7F4;
+  --pe-bg-gradient: radial-gradient(120% 90% at 10% 0%, rgba(16, 185, 129, 0.08) 0%, transparent 54%),
+    radial-gradient(95% 75% at 92% 10%, rgba(132, 204, 22, 0.06) 0%, transparent 50%),
+    linear-gradient(155deg, #F6FAF7 0%, #EEF6F1 52%, #F3F8F4 100%);
+  --pe-surface: rgba(255, 255, 255, 0.90);
+  --pe-sidebar-bg: rgba(255, 255, 255, 0.92);
+  --pe-header-bg: rgba(244, 250, 246, 0.86);
+  --pe-inset: #EFF5F1;
+  --pe-control: #E3EDE7;
+  --pe-control-hover: #D4E4DA;
+  --pe-border: #D6E3DA;
+  --pe-border-strong: #B6CEC0;
+  --pe-text: #141A16;
+  --pe-text-secondary: #3E4D44;
+  --pe-text-muted: #5F7066;
+  --pe-input-bg: #FFFFFF;
+  --pe-input-border: #B6CEC0;
+  --pe-placeholder: #7D8E84;
+  --pe-accent-teal: #0D7A5F;
+  --pe-accent-amber: #B45309;
+  --pe-accent-emerald: #15803D;
+  --pe-accent-blue: #2563EB;
+  --pe-track: #D9E6DD;
+  --pe-chart-grid: #D9E6DD;
+  --pe-chart-tick: #4B5B51;
+  --pe-chart-tooltip-bg: #FFFFFF;
+  --pe-chart-tooltip-border: #B6CEC0;
+  --pe-chart-tooltip-text: #141A16;
+  --pe-card-shadow: 0 1px 2px rgba(15, 36, 25, 0.04), 0 8px 22px -10px rgba(13, 122, 95, 0.09);
+}
+
+.dark {
+  --pe-canvas: #091310;
+  --pe-bg-gradient: radial-gradient(110% 85% at 12% 0%, rgba(44, 194, 149, 0.14) 0%, transparent 56%),
+    radial-gradient(90% 75% at 88% 14%, rgba(74, 222, 128, 0.08) 0%, transparent 50%),
+    linear-gradient(160deg, #08120F 0%, #0E211A 52%, #0A1612 100%);
+  --pe-surface: rgba(17, 29, 25, 0.88);
+  --pe-sidebar-bg: rgba(12, 23, 19, 0.92);
+  --pe-header-bg: rgba(9, 19, 16, 0.84);
+  --pe-inset: #0E1C17;
+  --pe-control: #172B24;
+  --pe-control-hover: #1E382F;
+  --pe-border: #1F372E;
+  --pe-border-strong: #2F5244;
+  --pe-text: #F2F7F4;
+  --pe-text-secondary: #CFE0D6;
+  --pe-text-muted: #8CA598;
+  --pe-input-bg: #14251F;
+  --pe-input-border: #284539;
+  --pe-placeholder: #6F877B;
+  --pe-accent-teal: #2CC295;
+  --pe-accent-amber: #E5B45D;
+  --pe-accent-emerald: #34D399;
+  --pe-accent-blue: #60A5FA;
+  --pe-track: #1F372E;
+  --pe-chart-grid: #1F372E;
+  --pe-chart-tick: #8CA598;
+  --pe-chart-tooltip-bg: #111D19;
+  --pe-chart-tooltip-border: #284539;
+  --pe-chart-tooltip-text: #F2F7F4;
+  --pe-card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 10px 24px -10px rgba(0, 0, 0, 0.52);
+}
+
+/* Nature Theme: Deep Ocean (Coastal Sea-Glass Light & Abyssal Bioluminescent Dark) */
+html[data-nature-theme="deep_ocean"] {
+  --color-teal-deep: #0369A1;
+  --color-teal-muted: #38BDF8;
+  --pe-canvas: #EDF6FB;
+  --pe-bg-gradient: radial-gradient(115% 88% at 8% 0%, rgba(14, 165, 233, 0.14) 0%, transparent 54%),
+    radial-gradient(95% 75% at 92% 12%, rgba(20, 184, 166, 0.11) 0%, transparent 52%),
+    linear-gradient(155deg, #F2FAFD 0%, #E3F2FA 52%, #E8F6F8 100%);
+  --pe-surface: rgba(255, 255, 255, 0.90);
+  --pe-sidebar-bg: rgba(252, 254, 255, 0.92);
+  --pe-header-bg: rgba(238, 248, 253, 0.86);
+  --pe-inset: #EAF4FA;
+  --pe-control: #DCECF6;
+  --pe-control-hover: #CBE2F0;
+  --pe-border: #CBE0EC;
+  --pe-border-strong: #A7C9DD;
+  --pe-text: #101A23;
+  --pe-text-secondary: #374B5C;
+  --pe-text-muted: #587084;
+  --pe-input-bg: #FFFFFF;
+  --pe-input-border: #A7C9DD;
+  --pe-placeholder: #7890A4;
+  --pe-accent-teal: #0369A1;
+  --pe-accent-blue: #0284C7;
+  --pe-track: #D4E6F1;
+  --pe-chart-grid: #D4E6F1;
+  --pe-chart-tick: #496074;
+  --pe-chart-tooltip-bg: #FFFFFF;
+  --pe-chart-tooltip-border: #A7C9DD;
+  --pe-chart-tooltip-text: #101A23;
+  --pe-card-shadow: 0 1px 2px rgba(10, 30, 50, 0.04), 0 8px 22px -10px rgba(3, 105, 161, 0.10);
+}
+
+html.dark[data-nature-theme="deep_ocean"] {
+  --color-teal-deep: #0369A1;
+  --color-teal-muted: #38BDF8;
+  --pe-canvas: #060E18;
+  --pe-bg-gradient: radial-gradient(115% 88% at 12% 0%, rgba(56, 189, 248, 0.16) 0%, transparent 56%),
+    radial-gradient(92% 76% at 90% 14%, rgba(45, 212, 191, 0.10) 0%, transparent 50%),
+    linear-gradient(160deg, #050C16 0%, #0A1C30 52%, #081524 100%);
+  --pe-surface: rgba(13, 25, 40, 0.88);
+  --pe-sidebar-bg: rgba(9, 18, 30, 0.92);
+  --pe-header-bg: rgba(6, 14, 24, 0.84);
+  --pe-inset: #0B1726;
+  --pe-control: #13273F;
+  --pe-control-hover: #1A3452;
+  --pe-border: #1B334D;
+  --pe-border-strong: #2A4D70;
+  --pe-text: #F0F6FC;
+  --pe-text-secondary: #C8DBED;
+  --pe-text-muted: #84A0BA;
+  --pe-input-bg: #102033;
+  --pe-input-border: #254363;
+  --pe-placeholder: #6B86A0;
+  --pe-accent-teal: #38BDF8;
+  --pe-accent-blue: #60A5FA;
+  --pe-track: #1B334D;
+  --pe-chart-grid: #1B334D;
+  --pe-chart-tick: #84A0BA;
+  --pe-chart-tooltip-bg: #0D1928;
+  --pe-chart-tooltip-border: #254363;
+  --pe-chart-tooltip-text: #F0F6FC;
+  --pe-card-shadow: inset 0 1px 0 rgba(186, 230, 253, 0.05), 0 10px 26px -10px rgba(0, 0, 0, 0.56);
+}
+
+/* Nature Theme: Sunset Desert (Sandstone Dawn Light & Canyon Twilight Dark) */
+html[data-nature-theme="sunset_desert"] {
+  --color-teal-deep: #C2410C;
+  --color-teal-muted: #FB923C;
+  --pe-canvas: #FAF0E6;
+  --pe-bg-gradient: radial-gradient(115% 88% at 10% 0%, rgba(249, 115, 22, 0.14) 0%, transparent 55%),
+    radial-gradient(95% 75% at 92% 12%, rgba(245, 158, 11, 0.12) 0%, transparent 52%),
+    linear-gradient(155deg, #FEF8F2 0%, #FAECE0 52%, #F9EFE9 100%);
+  --pe-surface: rgba(255, 252, 248, 0.91);
+  --pe-sidebar-bg: rgba(255, 251, 247, 0.93);
+  --pe-header-bg: rgba(252, 243, 234, 0.87);
+  --pe-inset: #F6E9DE;
+  --pe-control: #EFDACA;
+  --pe-control-hover: #E5CBB7;
+  --pe-border: #E8D4C4;
+  --pe-border-strong: #D4B59E;
+  --pe-text: #1E1410;
+  --pe-text-secondary: #523E35;
+  --pe-text-muted: #786054;
+  --pe-input-bg: #FFFFFF;
+  --pe-input-border: #D4B59E;
+  --pe-placeholder: #967D70;
+  --pe-accent-teal: #C2410C;
+  --pe-accent-amber: #B45309;
+  --pe-track: #EBD8C9;
+  --pe-chart-grid: #EBD8C9;
+  --pe-chart-tick: #654E43;
+  --pe-chart-tooltip-bg: #FFFFFF;
+  --pe-chart-tooltip-border: #D4B59E;
+  --pe-chart-tooltip-text: #1E1410;
+  --pe-card-shadow: 0 1px 2px rgba(45, 22, 12, 0.04), 0 8px 22px -10px rgba(194, 65, 12, 0.10);
+}
+
+html.dark[data-nature-theme="sunset_desert"] {
+  --color-teal-deep: #C2410C;
+  --color-teal-muted: #FB923C;
+  --pe-canvas: #140D10;
+  --pe-bg-gradient: radial-gradient(115% 88% at 12% 0%, rgba(251, 146, 60, 0.16) 0%, transparent 56%),
+    radial-gradient(92% 76% at 90% 14%, rgba(245, 158, 11, 0.11) 0%, transparent 50%),
+    linear-gradient(160deg, #130C0F 0%, #251517 52%, #191113 100%);
+  --pe-surface: rgba(31, 20, 22, 0.89);
+  --pe-sidebar-bg: rgba(23, 14, 17, 0.93);
+  --pe-header-bg: rgba(20, 13, 16, 0.85);
+  --pe-inset: #1B1114;
+  --pe-control: #2E1D20;
+  --pe-control-hover: #3B2528;
+  --pe-border: #3E282B;
+  --pe-border-strong: #5C3C40;
+  --pe-text: #FAF3EE;
+  --pe-text-secondary: #E3CFC6;
+  --pe-text-muted: #B09288;
+  --pe-input-bg: #26181B;
+  --pe-input-border: #4D3236;
+  --pe-placeholder: #8F746C;
+  --pe-accent-teal: #FB923C;
+  --pe-accent-amber: #FBBF24;
+  --pe-track: #3E282B;
+  --pe-chart-grid: #3E282B;
+  --pe-chart-tick: #B09288;
+  --pe-chart-tooltip-bg: #1F1416;
+  --pe-chart-tooltip-border: #4D3236;
+  --pe-chart-tooltip-text: #FAF3EE;
+  --pe-card-shadow: inset 0 1px 0 rgba(254, 215, 170, 0.05), 0 10px 26px -10px rgba(0, 0, 0, 0.56);
+}
+
+.pe-botanical-canvas {
+  background-color: var(--pe-canvas);
+  background-image: var(--pe-bg-gradient);
+  transition: background-color 240ms var(--pe-ease-out), color 180ms var(--pe-ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pe-botanical-canvas {
+    background-attachment: fixed;
+  }
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--pe-canvas);
+    color: var(--pe-text);
+    color-scheme: light;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    overscroll-behavior-y: contain;
+    touch-action: manipulation;
+  }
+
+  button,
+  a,
+  [role="button"],
+  select,
+  input {
+    touch-action: manipulation;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html[data-font-scale="large"] {
+    font-size: 18px;
+  }
+
+  html[data-font-scale="xlarge"] {
+    font-size: 20px;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  select,
+  textarea {
+    background-color: var(--pe-input-bg);
+    color: var(--pe-text);
+    border-color: var(--pe-input-border);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--pe-placeholder);
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    outline: none;
+    border-color: var(--pe-accent-teal);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  [role="button"]:focus-visible {
+    outline: 2px solid var(--pe-accent-teal);
+    outline-offset: 2px;
+  }
+
+  /* Prevent iOS Safari auto-zoom on form field focus and optimize native touch feel */
+  @media (max-width: 767px) {
+    input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+    select,
+    textarea {
+      font-size: 16px;
+    }
+  }
+
+  @media (pointer: coarse) {
+    input[type="checkbox"],
+    input[type="radio"] {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+    }
+  }
+}
+
+/* Native iOS / Android Safe-Area Helpers */
+.pt-safe {
+  padding-top: var(--safe-top);
+}
+.pb-safe {
+  padding-bottom: var(--safe-bottom);
+}
+.pl-safe {
+  padding-left: var(--safe-left);
+}
+.pr-safe {
+  padding-right: var(--safe-right);
+}
+.px-safe {
+  padding-left: var(--safe-left);
+  padding-right: var(--safe-right);
+}
+.py-safe {
+  padding-top: var(--safe-top);
+  padding-bottom: var(--safe-bottom);
+}
+
+/* Mobile Touch Target Comfort Floor (44px on coarse/mobile viewports for standalone controls) */
+@media (max-width: 639px) {
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pe-num-input::-webkit-outer-spin-button,
+.pe-num-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.pe-num-input {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Accessibility Modes (Dual-Theme Compatible) */
+html.a11y-high-contrast:not(.dark) body {
+  background-color: #FFFFFF;
+  color: #000000;
+}
+
+html.a11y-high-contrast.dark body {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+html.a11y-high-contrast:not(.dark) input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+html.a11y-high-contrast:not(.dark) select,
+html.a11y-high-contrast:not(.dark) textarea {
+  border-color: #161615;
+  background-color: #FFFFFF;
+  color: #000000;
+}
+
+html.a11y-high-contrast.dark input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+html.a11y-high-contrast.dark select,
+html.a11y-high-contrast.dark textarea {
+  border-color: #2CC295;
+  background-color: #111113;
+  color: #FFFFFF;
+}
+
+html.a11y-high-contrast *:focus-visible {
+  outline: 3px solid var(--pe-accent-teal);
+  outline-offset: 2px;
+}
+
+html.a11y-dyslexia body {
+  letter-spacing: 0.03em;
+  word-spacing: 0.08em;
+  line-height: 1.65;
+}
+
+html.a11y-large-targets button,
+html.a11y-large-targets [role="button"],
+html.a11y-large-targets a {
+  min-height: 48px;
+}
+
+html.a11y-reduced-motion *,
+html.a11y-reduced-motion *::before,
+html.a11y-reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #161615 !important;
+    color-scheme: light !important;
+  }
+
+  aside,
+  header,
+  nav[aria-label="Mobile navigation"],
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .print-sheet {
+    background: #FFFFFF !important;
+    color: #161615 !important;
+    border-color: #E4E2DC !important;
+    box-shadow: none !important;
+  }
+
+  .print-sheet * {
+    color: inherit;
+    box-shadow: none !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
+/* Biomechanical Exercise Demonstrations (compositor-only transforms) */
+@keyframes ex-press-vertical {
+  0%, 100% { transform: translateY(0px); }
+  45%, 55% { transform: translateY(-20px); }
+}
+
+@keyframes ex-press-down {
+  0%, 100% { transform: translateY(0px); }
+  45%, 55% { transform: translateY(20px); }
+}
+
+@keyframes ex-pull-vertical {
+  0%, 100% { transform: translateY(14px); }
+  45%, 55% { transform: translateY(-4px); }
+}
+
+@keyframes ex-row-horizontal {
+  0%, 100% { transform: translateX(0px); }
+  45%, 55% { transform: translateX(18px); }
+}
+
+/* Articulated Side-Profile Bench / Incline Elbow Kinematics */
+@keyframes ex-bench-bar {
+  0%, 100% { transform: translate(0px, 23px); }
+  45%, 55% { transform: translate(4px, 0px); }
+}
+
+@keyframes ex-bench-upper-l {
+  0%, 100% { transform: rotate(-108deg); }
+  45%, 55% { transform: rotate(-8deg); }
+}
+
+@keyframes ex-bench-forearm-l {
+  0%, 100% { transform: rotate(138deg); }
+  45%, 55% { transform: rotate(8deg); }
+}
+
+@keyframes ex-bench-upper-r {
+  0%, 100% { transform: rotate(64deg); }
+  45%, 55% { transform: rotate(12deg); }
+}
+
+@keyframes ex-bench-forearm-r {
+  0%, 100% { transform: rotate(-64deg); }
+  45%, 55% { transform: rotate(-12deg); }
+}
+
+/* Articulated Overhead Press Shoulder + Elbow */
+@keyframes ex-ohp-upper-l {
+  0%, 100% { transform: rotate(-108deg); }
+  45%, 55% { transform: rotate(-16deg); }
+}
+
+@keyframes ex-ohp-forearm-l {
+  0%, 100% { transform: rotate(108deg); }
+  45%, 55% { transform: rotate(16deg); }
+}
+
+@keyframes ex-ohp-upper-r {
+  0%, 100% { transform: rotate(108deg); }
+  45%, 55% { transform: rotate(16deg); }
+}
+
+@keyframes ex-ohp-forearm-r {
+  0%, 100% { transform: rotate(-108deg); }
+  45%, 55% { transform: rotate(-16deg); }
+}
+
+/* Articulated Lat Pulldown & Pullup Kinematics */
+@keyframes ex-lat-upper-l {
+  0%, 100% { transform: rotate(-14deg); }
+  45%, 55% { transform: rotate(-116deg); }
+}
+
+@keyframes ex-lat-forearm-l {
+  0%, 100% { transform: rotate(14deg); }
+  45%, 55% { transform: rotate(116deg); }
+}
+
+@keyframes ex-lat-upper-r {
+  0%, 100% { transform: rotate(14deg); }
+  45%, 55% { transform: rotate(116deg); }
+}
+
+@keyframes ex-lat-forearm-r {
+  0%, 100% { transform: rotate(-14deg); }
+  45%, 55% { transform: rotate(-116deg); }
+}
+
+@keyframes ex-pullup-forearm-l {
+  0%, 100% { transform: rotate(6deg); }
+  45%, 55% { transform: rotate(42deg); }
+}
+
+@keyframes ex-pullup-upper-l {
+  0%, 100% { transform: rotate(-12deg); }
+  45%, 55% { transform: rotate(-92deg); }
+}
+
+@keyframes ex-pullup-forearm-r {
+  0%, 100% { transform: rotate(-6deg); }
+  45%, 55% { transform: rotate(-42deg); }
+}
+
+@keyframes ex-pullup-upper-r {
+  0%, 100% { transform: rotate(12deg); }
+  45%, 55% { transform: rotate(92deg); }
+}
+
+/* Articulated Pushup & Dip Kinematics */
+@keyframes ex-pushup-body {
+  0%, 100% { transform: rotate(-16deg); }
+  45%, 55% { transform: rotate(0deg); }
+}
+
+@keyframes ex-dip-body {
+  0%, 100% { transform: translateY(0px); }
+  45%, 55% { transform: translateY(18px); }
+}
+
+@keyframes ex-dip-elbow-l {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 55% { transform: rotate(42deg); }
+}
+
+@keyframes ex-dip-elbow-r {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 55% { transform: rotate(-42deg); }
+}
+
+/* Articulated Side-Profile Squat Chain (Ankle -> Knee -> Hip -> Torso) */
+@keyframes ex-squat-shin {
+  0%, 100% { transform: rotate(4deg); }
+  45%, 55% { transform: rotate(22deg); }
+}
+
+@keyframes ex-squat-thigh {
+  0%, 100% { transform: rotate(-8deg); }
+  45%, 55% { transform: rotate(-108deg); }
+}
+
+@keyframes ex-squat-torso {
+  0%, 100% { transform: rotate(6deg); }
+  45%, 55% { transform: rotate(108deg); }
+}
+
+/* Articulated Hip Hinge / Deadlift Chain */
+@keyframes ex-dl-shin {
+  0%, 100% { transform: rotate(4deg); }
+  45%, 55% { transform: rotate(15deg); }
+}
+
+@keyframes ex-dl-thigh {
+  0%, 100% { transform: rotate(-6deg); }
+  45%, 55% { transform: rotate(-48deg); }
+}
+
+@keyframes ex-dl-torso {
+  0%, 100% { transform: rotate(4deg); }
+  45%, 55% { transform: rotate(86deg); }
+}
+
+@keyframes ex-dl-arm {
+  0%, 100% { transform: rotate(-2deg); }
+  45%, 55% { transform: rotate(-53deg); }
+}
+
+/* Articulated Split Lunge */
+@keyframes ex-lunge-drop {
+  0%, 100% { transform: translateY(0px); }
+  45%, 55% { transform: translateY(15px); }
+}
+
+@keyframes ex-lunge-front-shin {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 55% { transform: rotate(14deg); }
+}
+
+@keyframes ex-lunge-rear-thigh {
+  0%, 100% { transform: rotate(18deg); }
+  45%, 55% { transform: rotate(36deg); }
+}
+
+/* Articulated Leg Press */
+@keyframes ex-legpress-thigh {
+  0%, 100% { transform: rotate(-58deg); }
+  45%, 55% { transform: rotate(-16deg); }
+}
+
+@keyframes ex-legpress-shin {
+  0%, 100% { transform: rotate(96deg); }
+  45%, 55% { transform: rotate(22deg); }
+}
+
+@keyframes ex-legpress-sled {
+  0%, 100% { transform: translate(0px, 0px); }
+  45%, 55% { transform: translate(15px, -13px); }
+}
+
+/* Articulated Single-Joint Limbs */
+@keyframes ex-arm-raise-left {
+  0%, 100% { transform: rotate(-6deg); }
+  45%, 55% { transform: rotate(-84deg); }
+}
+
+@keyframes ex-arm-raise-right {
+  0%, 100% { transform: rotate(6deg); }
+  45%, 55% { transform: rotate(84deg); }
+}
+
+@keyframes ex-curl-forearm {
+  0%, 100% { transform: rotate(8deg); }
+  45%, 55% { transform: rotate(-112deg); }
+}
+
+@keyframes ex-pushdown-forearm {
+  0%, 100% { transform: rotate(96deg); }
+  45%, 55% { transform: rotate(10deg); }
+}
+
+@keyframes ex-oh-tricep-forearm {
+  0%, 100% { transform: rotate(-118deg); }
+  45%, 55% { transform: rotate(-10deg); }
+}
+
+@keyframes ex-fly-left {
+  0%, 100% { transform: rotate(-42deg); }
+  45%, 55% { transform: rotate(10deg); }
+}
+
+@keyframes ex-fly-right {
+  0%, 100% { transform: rotate(42deg); }
+  45%, 55% { transform: rotate(-10deg); }
+}
+
+@keyframes ex-leg-swing {
+  0%, 100% { transform: rotate(4deg); }
+  45%, 55% { transform: rotate(-78deg); }
+}
+
+@keyframes ex-leg-curl-swing {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 55% { transform: rotate(-92deg); }
+}
+
+@keyframes ex-calf-lift {
+  0%, 100% { transform: translateY(4px); }
+  45%, 55% { transform: translateY(-9px); }
+}
+
+@keyframes ex-crunch-curl {
+  0%, 100% { transform: rotate(4deg); }
+  45%, 55% { transform: rotate(38deg); }
+}
+
+@keyframes ex-plank-brace {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-2px); }
+}
+
+@keyframes ex-pedal-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes ex-stride-a {
+  0%, 100% { transform: rotate(-28deg); }
+  50% { transform: rotate(28deg); }
+}
+
+@keyframes ex-stride-b {
+  0%, 100% { transform: rotate(28deg); }
+  50% { transform: rotate(-28deg); }
+}
+
+@keyframes ex-stride-knee {
+  0%, 100% { transform: rotate(18deg); }
+  50% { transform: rotate(62deg); }
+}
+
+@keyframes ex-row-torso {
+  0%, 100% { transform: rotate(14deg); }
+  45%, 55% { transform: rotate(-14deg); }
+}
+
+@keyframes ex-muscle-pulse {
+  0%, 100% { opacity: 0.25; }
+  45%, 55% { opacity: 0.92; }
+}
+
+@keyframes ex-rom-sweep {
+  0%, 100% { transform: scaleX(0.08); }
+  45%, 55% { transform: scaleX(1); }
+}
+
+.ex-anim-stage * {
+  transform-box: view-box;
+}
+
+.ex-anim-paused * {
+  animation-play-state: paused !important;
+}
+
+

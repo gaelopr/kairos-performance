@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#111113" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Kairos" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <title>Kairos Performance — Economic, Physical &amp; Mental Tracker</title>
+    <meta
+      name="description"
+      content="Track your finances, workouts, nutrition, deep focus, and daily goals in one calm personal workspace with Kairos Performance."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kairos Performance" />
+    <meta property="og:title" content="Kairos Performance — Economic, Physical &amp; Mental Tracker" />
+    <meta
+      property="og:description"
+      content="Track your finances, workouts, nutrition, deep focus, and daily goals in one calm personal workspace with Kairos Performance."
+    />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta
+      property="og:image:alt"
+      content="Kairos Performance dashboard preview across Economic, Physical, and Mental pillars"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kairos Performance — Economic, Physical &amp; Mental Tracker" />
+    <meta
+      name="twitter:description"
+      content="Track your finances, workouts, nutrition, deep focus, and daily goals in one calm personal workspace with Kairos Performance."
+    />
+    <meta name="twitter:image" content="/og-image.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="Kairos Performance dashboard preview across Economic, Physical, and Mental pillars"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Kairos Performance",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "All",
+        "description": "Track your finances, workouts, nutrition, deep focus, and daily goals in one calm personal workspace with Kairos Performance.",
+        "image": "/og-image.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('kairos_accessibility_settings');
+          var parsed = raw ? JSON.parse(raw) : null;
+          var mode = parsed && parsed.theme ? parsed.theme : 'system';
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var isDark = mode === 'dark' || (mode === 'system' && !prefersLight);
+          var root = document.documentElement;
+          root.classList.toggle('dark', isDark);
+          root.dataset.theme = isDark ? 'dark' : 'light';
+          var nature = (parsed && parsed.natureTheme) || localStorage.getItem('kairos_nature_theme') || 'forest_green';
+          root.dataset.natureTheme = nature;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          var canvasMap = isDark
+            ? { forest_green: '#091310', deep_ocean: '#060E18', sunset_desert: '#140D10' }
+            : { forest_green: '#F8F7F4', deep_ocean: '#EDF6FB', sunset_desert: '#FAF0E6' };
+          if (meta) meta.setAttribute('content', canvasMap[nature] || (isDark ? '#091310' : '#F8F7F4'));
+          var canonical = document.querySelector('link[rel="canonical"]');
+          if (!canonical) {
+            canonical = document.createElement('link');
+            canonical.setAttribute('rel', 'canonical');
+            document.head.appendChild(canonical);
+          }
+          canonical.setAttribute('href', window.location.origin + '/');
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F8F7F4] text-[#161615] dark:bg-[#111113] dark:text-[#F4F4F5] antialiased selection:bg-[#0D7A5F] selection:text-white dark:selection:bg-[#2CC295] dark:selection:text-[#111113]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

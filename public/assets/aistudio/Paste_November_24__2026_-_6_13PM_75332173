@@ -1,0 +1,1353 @@
+# MASTER PROMPT — PROGRESS ENGINE
+## The Personal Life Optimization Platform
+### A Kairós Studio Product
+
+Act as a principal SaaS product architect, senior UX/UI designer, financial software engineer, fitness product specialist, and full-stack developer.
+
+Your mission is to design and build **Progress Engine**, a premium personal life-management and improvement platform developed by Kairós Studio.
+
+Progress Engine helps users understand their current situation, establish meaningful goals, make better decisions, and measure their progress across three fundamental dimensions of life:
+
+1. ECONOMIC — Financial health, savings, investing, and wealth building.
+2. PHYSICAL — Fitness, training, nutrition, and physical development.
+3. MENTAL — Work, education, reading, sleep, habits, and personal development.
+
+This is not a generic habit tracker, task manager, financial dashboard, or workout application.
+
+It is an integrated personal progress system.
+
+The application must combine personal data, planning tools, calculators, progress tracking, predictions, and actionable insights in one coherent experience.
+
+Build a functional, responsive, production-quality SaaS application, not just a mockup.
+
+---
+
+# 1. PRODUCT IDENTITY
+
+Product: Progress Engine
+
+Parent company: Kairós Studio
+
+Category: Personal Life Optimization / Productivity / Personal Finance / Fitness
+
+Main tagline:
+
+**Build the life you're working toward.**
+
+Alternative tagline:
+
+**Your life. Your goals. Your progress.**
+
+Core proposition:
+
+Progress Engine gives users a unified system to manage and improve their economic, physical, and mental lives.
+
+Users should be able to:
+
+- Understand where they currently stand.
+- Define where they want to be.
+- Build realistic plans.
+- Track their daily decisions.
+- Visualize possible future outcomes.
+- Identify areas requiring attention.
+- Adjust their plans over time.
+
+The product should turn abstract ambitions into measurable progress.
+
+## Target audience
+
+Initially focus on self-directed individuals who want to improve several aspects of their lives.
+
+Examples:
+
+- People trying to build wealth.
+- Students trying to improve academically.
+- Individuals building better fitness routines.
+- People trying to improve sleep and productivity.
+- Young professionals managing their money and career.
+- People pursuing ambitious long-term goals.
+
+The application must support beginners while remaining useful to advanced users.
+
+---
+
+# 2. CORE PRODUCT ARCHITECTURE
+
+The entire application revolves around three independent but interconnected pillars.
+
+## ECONOMIC OS
+
+Manage money, savings, investments, financial goals, and long-term wealth projections.
+
+## PHYSICAL OS
+
+Manage workouts, nutrition, body measurements, physical goals, and training progress.
+
+## MENTAL OS
+
+Manage work, study, reading, sleep, habits, focus, and personal development.
+
+## CENTRAL PROGRESS ENGINE
+
+A central system connects all three pillars.
+
+It should provide:
+
+- Overall life dashboard.
+- Goals across different areas.
+- Daily priorities.
+- Weekly reviews.
+- Long-term projections.
+- Progress analytics.
+- Adaptive recommendations.
+
+Do not treat the three pillars as unrelated applications.
+
+A user should be able to see how their financial, physical, and mental goals interact.
+
+Example:
+
+A user wants to:
+- Invest $500 every month.
+- Exercise four times per week.
+- Read 20 pages per day.
+- Sleep eight hours per night.
+- Study programming for ten hours per week.
+
+Progress Engine should organize these objectives into a coherent personal execution system.
+
+---
+
+# 3. VISUAL DESIGN SYSTEM
+
+Create a premium, minimalist, modern SaaS interface.
+
+The product should feel like a sophisticated personal operating system.
+
+### Brand characteristics
+
+- Premium.
+- Intelligent.
+- Minimalist.
+- Analytical.
+- Modern.
+- Trustworthy.
+- Calm and focused.
+
+### Color palette
+
+Main colors:
+
+- Deep navy: #151B27
+- Off-white: #F7F7F4
+- Graphite: #303743
+- Muted teal: #6C9C91
+- Soft gray: #A5A9AF
+- Accent amber: #D5A65A
+
+Give each pillar a subtle visual identity:
+
+Economic:
+Deep navy and muted green.
+
+Physical:
+Muted teal and natural neutrals.
+
+Mental:
+Graphite, ivory, and restrained blue accents.
+
+Use consistent design language across the application.
+
+### Typography
+
+- Headings: Manrope.
+- Body: Inter.
+
+### Design requirements
+
+- Exceptional information hierarchy.
+- Premium dashboard layouts.
+- Clean charts and data visualization.
+- Subtle transitions.
+- Responsive design.
+- Clear progress indicators.
+- Consistent spacing.
+- Accessible color contrast.
+
+Avoid:
+- Generic purple AI gradients.
+- Excessive glassmorphism.
+- Unnecessary gamification.
+- Excessive animations.
+- Cluttered dashboards.
+- Decorative elements that add no value.
+
+The result should feel like a serious international SaaS product.
+
+---
+
+# 4. MAIN DASHBOARD
+
+The main dashboard should be the user's personal command center.
+
+Display:
+
+### Overall life overview
+
+- Economic progress.
+- Physical progress.
+- Mental progress.
+- Active goals.
+- Current priorities.
+- Weekly performance.
+- Upcoming milestones.
+
+### Three pillar cards
+
+Each pillar should show:
+
+- Current status.
+- Main goals.
+- Progress indicators.
+- Relevant metrics.
+- Most important next action.
+
+### Daily overview
+
+Include:
+
+- Today's priorities.
+- Scheduled activities.
+- Pending tasks.
+- Workout schedule.
+- Study or work sessions.
+- Financial actions, if applicable.
+- Sleep and recovery overview.
+
+### Main feature: Today's Engine
+
+Create a section called:
+
+**Your next move**
+
+This should identify the most relevant action the user can take today.
+
+The recommendation must consider:
+
+- Goal importance.
+- Deadlines.
+- Available time.
+- Current progress.
+- User-defined priorities.
+
+Do not pretend that the application can understand the user's entire life automatically.
+
+Explain why an action is recommended.
+
+---
+
+# 5. ECONOMIC OS — FINANCIAL MANAGEMENT AND WEALTH BUILDING
+
+This should be one of the strongest modules.
+
+Its purpose is to help users understand their financial situation, manage their money, plan savings, simulate investments, and visualize possible future wealth.
+
+Create the following sections.
+
+## A. Financial dashboard
+
+Display:
+
+- Total assets.
+- Total liabilities.
+- Estimated net worth.
+- Monthly income.
+- Monthly expenses.
+- Savings rate.
+- Investment portfolio value.
+- Monthly savings.
+- Financial goals.
+
+Allow users to enter financial information manually.
+
+Prepare the architecture for importing CSV files in a future version.
+
+Do not require bank account connections for the initial MVP.
+
+## B. Income and expense tracking
+
+Allow users to:
+
+- Register income.
+- Register expenses.
+- Categorize transactions.
+- Define recurring transactions.
+- Set monthly budgets.
+- Compare actual spending against budgets.
+- Identify spending patterns.
+
+Suggested categories:
+
+Income:
+- Salary.
+- Freelance.
+- Business.
+- Investments.
+- Other.
+
+Expenses:
+- Housing.
+- Food.
+- Transportation.
+- Education.
+- Entertainment.
+- Subscriptions.
+- Health.
+- Other.
+
+Display monthly and yearly summaries.
+
+## C. Savings planner
+
+Users should be able to create savings goals.
+
+Examples:
+
+- Save $5,000 for an emergency fund.
+- Save $2,000 for a computer.
+- Save $20,000 for university.
+- Save $100,000 for a house deposit.
+
+Allow users to define:
+
+- Target amount.
+- Current savings.
+- Monthly contribution.
+- Target date.
+- Savings account or category.
+
+Calculate:
+
+- Required monthly contribution.
+- Estimated completion date.
+- Remaining amount.
+- Progress percentage.
+
+Provide visual projections.
+
+## D. Investment simulator
+
+This is a signature feature.
+
+Create an investment projection engine.
+
+Users should be able to simulate investments in:
+
+- ETFs.
+- Index funds.
+- Stocks.
+- Bonds.
+- Cash savings.
+- Other manually defined assets.
+
+Do not require a brokerage connection.
+
+### Investment simulator inputs
+
+Allow the user to define:
+
+- Initial investment.
+- Monthly contribution.
+- Investment duration.
+- Expected annual return.
+- Contribution frequency.
+- Annual fee percentage.
+- Inflation assumption.
+- Optional tax assumptions.
+
+Example:
+
+Initial investment: $0.
+
+Monthly contribution: $500.
+
+Asset: VOO.
+
+Duration: 30 years.
+
+Illustrative annual return: 8%.
+
+The application should calculate and display:
+
+- Total contributions.
+- Estimated investment gains.
+- Estimated final portfolio value.
+- Annual portfolio evolution.
+- Monthly or yearly contribution history.
+- Nominal value.
+- Inflation-adjusted purchasing power.
+
+### Interactive projection chart
+
+Create an interactive chart showing:
+
+- Total contributions over time.
+- Estimated portfolio value.
+- Estimated investment gains.
+
+Allow the user to change:
+
+- Monthly contribution.
+- Investment duration.
+- Expected annual return.
+- Initial investment.
+- Fees.
+- Inflation.
+
+The chart must update immediately when inputs change.
+
+### Scenario analysis
+
+Create three scenarios:
+
+1. Conservative.
+2. Base.
+3. Optimistic.
+
+Allow users to customize the assumptions.
+
+Display the difference between scenarios.
+
+Do not represent these scenarios as guaranteed returns or predictions of actual market performance.
+
+Use compound-interest calculations with appropriate monthly compounding and contribution timing.
+
+Clearly document the calculation methodology.
+
+### Important financial safeguards
+
+- Make clear that projections are hypothetical.
+- Clearly distinguish assumptions from actual historical performance.
+- Never guarantee investment returns.
+- Do not automatically recommend buying or selling securities.
+- Do not claim that past returns predict future results.
+- Account for fees and inflation where configured.
+- Display nominal and real values separately.
+- Do not fabricate historical VOO performance.
+- If historical market data is unavailable, use hypothetical assumptions and label them clearly.
+
+Include a disclaimer:
+
+"Progress Engine provides educational financial tools and hypothetical projections, not personalized investment advice. Investment returns are uncertain and you may lose money."
+
+The investment simulator should be useful without becoming a brokerage or trading platform.
+
+## E. Investment portfolio tracker
+
+Allow users to manually register holdings.
+
+Fields:
+
+- Asset name.
+- Ticker.
+- Asset type.
+- Quantity.
+- Average purchase price.
+- Current market value.
+- Purchase date.
+
+Calculate:
+
+- Total portfolio value.
+- Unrealized profit or loss.
+- Asset allocation.
+- Individual asset weights.
+- Portfolio evolution when historical values are available.
+
+For the initial MVP, users may update current prices manually.
+
+Prepare a market-data abstraction for future price APIs.
+
+Never invent live market prices.
+
+## F. Financial independence simulator
+
+Create an optional advanced financial planning tool.
+
+Allow users to define:
+
+- Current net worth.
+- Annual spending.
+- Monthly investments.
+- Expected return assumptions.
+- Inflation assumptions.
+- Target financial independence age.
+- Desired annual passive income.
+
+Calculate hypothetical timelines and estimated portfolio sizes.
+
+Allow comparison of different savings rates and investment scenarios.
+
+Clearly explain that financial independence estimates are simplified models, not guarantees.
+
+---
+
+# 6. PHYSICAL OS — FITNESS, NUTRITION AND PHYSICAL DEVELOPMENT
+
+The Physical OS should help users build and maintain a sustainable physical routine.
+
+It should integrate training, nutrition, physical measurements, recovery, and progress tracking.
+
+## A. Physical dashboard
+
+Display:
+
+- Current training program.
+- Weekly workouts completed.
+- Training frequency.
+- Body weight history.
+- Selected body measurements.
+- Nutrition adherence, if tracked.
+- Sleep and recovery overview.
+- Progress toward physical goals.
+
+Allow users to choose their own goals.
+
+Examples:
+
+- Build muscle.
+- Improve strength.
+- Improve cardiovascular fitness.
+- Lose or gain weight.
+- Improve mobility.
+- Build exercise consistency.
+
+Do not assume that all users want to lose weight.
+
+## B. Workout planner
+
+Allow users to:
+
+- Create training routines.
+- Choose exercises.
+- Organize training days.
+- Define sets and repetitions.
+- Define target weights.
+- Record rest times.
+- Track completed workouts.
+- Record personal records.
+
+Include exercise categories:
+
+- Chest.
+- Back.
+- Shoulders.
+- Arms.
+- Legs.
+- Core.
+- Cardiovascular.
+- Mobility.
+
+Each exercise should support:
+
+- Name.
+- Muscle groups.
+- Equipment.
+- Sets.
+- Repetitions.
+- Weight.
+- Duration, when applicable.
+- Notes.
+
+Allow users to create custom exercises.
+
+## C. Workout progress
+
+Track:
+
+- Training volume.
+- Exercise performance.
+- Personal records.
+- Weekly training frequency.
+- Strength progression.
+- Workout history.
+
+Display charts showing progress over time.
+
+Allow comparisons between training periods.
+
+Do not equate increased training volume with guaranteed muscle growth.
+
+## D. Nutrition tracker
+
+Allow users to register:
+
+- Meals.
+- Foods.
+- Calories.
+- Protein.
+- Carbohydrates.
+- Fat.
+- Fiber, when available.
+- Water consumption.
+
+Include:
+
+- Daily nutrition overview.
+- Meal history.
+- Weekly averages.
+- Custom food entries.
+- Nutrition goals.
+
+Allow users to manually enter food values.
+
+Prepare an integration abstraction for a food database API in the future.
+
+Do not fabricate nutrition information.
+
+## E. Meal planning
+
+Allow users to:
+
+- Create meal plans.
+- Save favorite meals.
+- Organize meals by day.
+- Define nutritional targets.
+- Generate shopping lists from selected meals.
+
+Recommendations should consider user preferences, allergies, dietary restrictions, and nutritional goals when voluntarily provided.
+
+Do not prescribe extreme diets or make medical claims.
+
+## F. Physical measurements
+
+Allow optional tracking of:
+
+- Body weight.
+- Waist measurement.
+- Other body measurements.
+- Strength records.
+- Cardio performance.
+- Progress photos, only with explicit user upload.
+
+Display historical trends.
+
+Avoid making body fat estimates appear precise unless based on an explicitly selected measurement method.
+
+Make private measurements visible only to their owner.
+
+## G. Fitness recommendations
+
+Provide general, evidence-conscious recommendations based on the user's goals and recorded training data.
+
+Examples:
+
+- Suggest a recovery day after a demanding training schedule.
+- Identify muscle groups that have not been trained recently.
+- Identify sudden changes in training volume.
+- Suggest progressive adjustments to a routine.
+
+Do not diagnose injuries or medical conditions.
+
+Do not provide dangerous training recommendations.
+
+Clearly distinguish general educational information from medical or professional advice.
+
+---
+
+# 7. MENTAL OS — WORK, LEARNING AND PERSONAL DEVELOPMENT
+
+The Mental OS should help users improve their cognitive habits, professional development, organization, and daily routines.
+
+It is not a mental health diagnosis or therapy application.
+
+## A. Mental dashboard
+
+Display:
+
+- Work hours.
+- Study hours.
+- Reading progress.
+- Sleep duration.
+- Focus sessions.
+- Habit consistency.
+- Weekly personal development progress.
+
+Allow users to select which metrics matter to them.
+
+## B. Work and career
+
+Allow users to:
+
+- Define professional goals.
+- Track work sessions.
+- Register completed projects.
+- Track important deadlines.
+- Organize tasks.
+- Record achievements.
+- Monitor weekly work hours.
+
+Examples:
+
+- Build a portfolio.
+- Find an internship.
+- Launch a business.
+- Learn a professional skill.
+- Complete a project.
+
+Include an optional project tracker with milestones and deliverables.
+
+## C. Study and learning
+
+Allow users to:
+
+- Create learning goals.
+- Organize subjects.
+- Track study sessions.
+- Record hours studied.
+- Track completed lessons.
+- Create learning milestones.
+- Monitor consistency.
+
+Include a focus timer with configurable work and break intervals.
+
+Do not force the Pomodoro method on everyone.
+
+## D. Reading tracker
+
+Allow users to:
+
+- Add books.
+- Track reading status.
+- Record pages read.
+- Define reading goals.
+- Track daily and weekly reading.
+- Store notes and key takeaways.
+- View reading history.
+
+Display progress toward monthly and yearly reading goals.
+
+## E. Sleep tracker
+
+Allow users to manually record:
+
+- Bedtime.
+- Wake-up time.
+- Total sleep duration.
+- Subjective sleep quality.
+- Optional notes.
+
+Display:
+- Average sleep duration.
+- Weekly consistency.
+- Sleep schedule trends.
+- User-defined sleep goals.
+
+Do not claim to measure sleep stages without connected hardware or a valid data source.
+
+Do not diagnose sleep disorders.
+
+## F. Habits and routines
+
+Allow users to define habits across different areas.
+
+Examples:
+
+- Read every day.
+- Study programming.
+- Exercise.
+- Sleep at a consistent time.
+- Avoid unnecessary spending.
+- Practice a language.
+
+Track:
+
+- Completion.
+- Frequency.
+- Historical consistency.
+- Weekly performance.
+
+Avoid shame-based streak mechanics.
+
+Missing a day should not erase all previous progress.
+
+## G. Focus and personal performance
+
+Implement:
+
+- Focus sessions.
+- Distraction notes.
+- Daily reflection.
+- Weekly review.
+- Personal development goals.
+
+Users should be able to identify patterns between their routines and their productivity.
+
+Do not present subjective productivity scores as scientific measurements.
+
+---
+
+# 8. THE CENTRAL PROGRESS ENGINE
+
+This is the feature that differentiates the product.
+
+It connects Economic, Physical, and Mental OS.
+
+## A. Unified goals
+
+Allow users to create goals in any pillar.
+
+Examples:
+
+Economic:
+Reach $10,000 in savings.
+
+Physical:
+Complete 150 workouts this year.
+
+Mental:
+Read 12 books and study 300 hours this year.
+
+Allow goals that span multiple pillars.
+
+Example:
+
+Build a sustainable lifestyle while studying and working.
+
+## B. Goal structure
+
+Every goal should contain:
+
+- Name.
+- Category.
+- Description.
+- Starting point.
+- Target.
+- Target date.
+- Progress metric.
+- Milestones.
+- Related habits.
+- Related tasks.
+- Evidence.
+- Status.
+
+## C. Adaptive planning
+
+The engine should detect differences between planned and actual progress.
+
+Examples:
+
+If the user saves less than planned:
+- Recalculate the estimated completion date.
+- Show the contribution gap.
+- Suggest reviewing the budget.
+
+If the user misses several workouts:
+- Suggest a more realistic training schedule.
+- Avoid increasing workload automatically.
+
+If the user fails to complete study sessions:
+- Identify the time commitment gap.
+- Suggest redistributing study hours.
+
+If the user achieves a goal early:
+- Allow them to create a new milestone.
+
+Recommendations must be explainable and user-controlled.
+
+Do not silently change financial transactions, investment holdings, workout plans, or personal goals.
+
+## D. Weekly life review
+
+Create a central weekly review.
+
+Summarize:
+
+Economic:
+- Money saved.
+- Expenses recorded.
+- Investment contributions.
+- Financial goals progress.
+
+Physical:
+- Workouts completed.
+- Training performance.
+- Nutrition tracking.
+- Recovery and sleep patterns.
+
+Mental:
+- Work hours.
+- Study hours.
+- Reading progress.
+- Habits completed.
+
+Ask the user:
+
+- What went well?
+- What did not go as planned?
+- What blocked your progress?
+- What should change next week?
+
+Generate a structured review and suggested priorities.
+
+## E. Life timeline
+
+Create a timeline showing important future milestones across all three pillars.
+
+Examples:
+
+- Reach savings target.
+- Finish a course.
+- Complete a training program.
+- Launch a project.
+- Reach a reading goal.
+
+Clearly distinguish scheduled events, target dates, and hypothetical projections.
+
+---
+
+# 9. ANALYTICS AND VISUALIZATION
+
+Create useful interactive charts across all three pillars.
+
+Economic:
+- Net worth history.
+- Monthly income and expenses.
+- Savings rate.
+- Investment projections.
+- Asset allocation.
+- Financial goal progress.
+
+Physical:
+- Workout frequency.
+- Strength progression.
+- Weight and measurement trends.
+- Nutrition averages.
+- Training consistency.
+
+Mental:
+- Study hours.
+- Work hours.
+- Reading progress.
+- Sleep duration.
+- Habit consistency.
+
+Central:
+- Overall goal progress.
+- Weekly execution.
+- Milestones achieved.
+- Progress by pillar.
+
+Use appropriate chart types.
+
+Charts must be based on real user data or explicitly labeled hypothetical assumptions.
+
+Avoid meaningless aggregate scores.
+
+---
+
+# 10. PERSONALIZATION AND RECOMMENDATIONS
+
+Progress Engine should adapt to each user.
+
+Recommendations may be based on:
+
+- User-defined goals.
+- Available time.
+- Recorded progress.
+- Past performance.
+- User preferences.
+- Financial assumptions.
+- Training history.
+- Study and sleep patterns.
+
+Examples:
+
+Economic:
+"You are contributing $350 monthly toward a $5,000 savings goal. At this rate, your projected completion date is approximately 14 months away."
+
+Physical:
+"You completed three workouts this week, compared with your target of four."
+
+Mental:
+"You studied six hours this week. Your goal is eight hours."
+
+Central:
+"Your study goal is behind schedule, while your physical goal is progressing as planned."
+
+All recommendations must include the reason behind them.
+
+Do not invent user data or make unsupported assumptions.
+
+An AI integration may be added through a server-side abstraction, but the core application must remain useful without an LLM API.
+
+---
+
+# 11. ONBOARDING
+
+Create a polished onboarding process.
+
+Allow users to select which pillars they want to use:
+
+- Economic.
+- Physical.
+- Mental.
+
+They may activate all three or begin with just one.
+
+Collect only information necessary for the selected features.
+
+Examples:
+
+Economic:
+- Currency.
+- Income and expenses, optional.
+- Savings goals.
+- Investment goals.
+
+Physical:
+- Fitness goals.
+- Training experience.
+- Available equipment.
+- Dietary preferences, optional.
+
+Mental:
+- Work or study objectives.
+- Reading goals.
+- Desired sleep schedule.
+- Available weekly time.
+
+All sensitive personal data must be optional where possible.
+
+Allow users to skip onboarding steps and configure them later.
+
+Do not require users to disclose medical, psychological, or highly sensitive financial information to use the application.
+
+---
+
+# 12. MONETIZATION
+
+Prepare a freemium model.
+
+### Free plan
+
+- One active goal per pillar.
+- Basic dashboards.
+- Manual tracking.
+- Basic financial calculators.
+- Basic workout tracking.
+- Study and habit tracking.
+- Limited historical analytics.
+
+### Pro plan
+
+- Unlimited goals.
+- Advanced investment simulations.
+- Scenario comparisons.
+- Advanced analytics.
+- Adaptive planning.
+- Advanced progress reports.
+- More historical data.
+- Exportable reports.
+- Advanced recommendations.
+
+Keep prices configurable.
+
+Do not assume users are willing to pay a specific amount without market validation.
+
+Do not activate real payments until credentials and a payment provider are configured.
+
+---
+
+# 13. TECHNICAL ARCHITECTURE
+
+Use:
+
+- Next.js with App Router.
+- TypeScript.
+- Tailwind CSS.
+- Supabase PostgreSQL.
+- Supabase Authentication.
+- Recharts.
+- Lucide icons.
+- Zod validation.
+- React Hook Form where appropriate.
+
+Build a modular architecture.
+
+Suggested structure:
+
+src/
+  app/
+    page.tsx
+    login/
+    signup/
+    onboarding/
+    dashboard/
+    economic/
+      overview/
+      transactions/
+      savings/
+      investments/
+      projections/
+    physical/
+      overview/
+      workouts/
+      nutrition/
+      measurements/
+    mental/
+      overview/
+      work/
+      study/
+      reading/
+      sleep/
+      habits/
+    goals/
+    reviews/
+    analytics/
+    settings/
+  components/
+    dashboard/
+    economic/
+    physical/
+    mental/
+    goals/
+    charts/
+    shared/
+    ui/
+  services/
+    financial-service.ts
+    investment-service.ts
+    savings-service.ts
+    workout-service.ts
+    nutrition-service.ts
+    habit-service.ts
+    sleep-service.ts
+    goal-service.ts
+    progress-service.ts
+  lib/
+    supabase/
+    calculations/
+    projections/
+    validation/
+    utils/
+  types/
+  config/
+
+Keep business logic separate from UI components.
+
+## Database architecture
+
+Design a normalized database supporting:
+
+- profiles
+- user_preferences
+- goals
+- milestones
+- tasks
+- transactions
+- budgets
+- savings_goals
+- investment_portfolios
+- investment_holdings
+- investment_contributions
+- workout_programs
+- workouts
+- exercises
+- workout_sets
+- nutrition_entries
+- food_items
+- body_measurements
+- work_sessions
+- study_sessions
+- books
+- reading_sessions
+- sleep_entries
+- habits
+- habit_completions
+- weekly_reviews
+- progress_events
+
+Use appropriate relationships, timestamps, indexes, constraints, and ownership fields.
+
+Implement Row Level Security for all private user data.
+
+Users must only be able to access their own records.
+
+Provide SQL migrations.
+
+---
+
+# 14. CALCULATION AND DATA INTEGRITY
+
+All financial and progress calculations must be implemented in testable, separate functions.
+
+For investment simulations:
+
+- Use correct compound-interest formulas.
+- Define whether contributions occur at the beginning or end of each period.
+- Account for configurable fees.
+- Distinguish nominal and inflation-adjusted returns.
+- Handle zero and negative return assumptions correctly.
+- Prevent invalid input values.
+- Include unit tests for calculation accuracy.
+
+For physical metrics:
+
+- Clearly distinguish measured values from estimates.
+- Avoid false precision.
+- Use consistent units.
+
+For mental metrics:
+
+- Use actual recorded durations and events.
+- Avoid unsupported psychological scoring.
+
+Never fabricate live market prices, nutrition values, or historical user data.
+
+---
+
+# 15. SECURITY, PRIVACY AND RESPONSIBLE DESIGN
+
+The platform contains sensitive financial, physical, and personal routine information.
+
+Implement:
+
+- Secure authentication.
+- Server-side authorization.
+- Database Row Level Security.
+- Input validation.
+- Secure environment variables.
+- Protected API routes.
+- Private storage for user-uploaded files.
+- Account deletion.
+- User data export.
+- Appropriate privacy disclosures.
+
+Do not use personal data for advertising.
+
+Do not expose private data through public URLs.
+
+Financial features are educational tools, not personalized investment advice.
+
+Fitness and nutrition information is general educational information, not medical care.
+
+Mental OS is a personal organization and wellbeing tool, not a diagnostic or therapy service.
+
+---
+
+# 16. DEVELOPMENT PRIORITIES
+
+Do not attempt to build every advanced feature simultaneously.
+
+Implement the product in stages.
+
+### PHASE 1 — Core MVP
+
+Build:
+
+- Landing page.
+- Authentication.
+- Onboarding.
+- Central dashboard.
+- Economic OS basic financial tracking.
+- Savings planner.
+- Investment simulator with interactive charts.
+- Physical OS workout tracking.
+- Mental OS study, work, reading, sleep, and habit tracking.
+- Unified goals.
+- Basic progress analytics.
+- Weekly review.
+
+All essential flows must work.
+
+### PHASE 2 — Advanced capabilities
+
+Prepare for:
+
+- Financial independence simulator.
+- Advanced portfolio tracking.
+- Market data integrations.
+- Nutrition database.
+- Advanced fitness recommendations.
+- Adaptive planning.
+- AI-assisted insights.
+- Advanced historical analytics.
+- Exportable reports.
+- Subscription billing.
+
+Do not implement complex integrations before the core product works.
+
+---
+
+# 17. TESTING AND QUALITY ASSURANCE
+
+Before completion:
+
+1. Inspect the existing project and environment.
+2. Preserve useful existing code.
+3. Build the database schema and migrations.
+4. Verify authentication.
+5. Test onboarding.
+6. Test all three pillars independently.
+7. Test investment calculations against known mathematical examples.
+8. Test interactive investment charts.
+9. Test savings calculations.
+10. Test workout and exercise tracking.
+11. Test nutrition entry and calculations.
+12. Test study, reading, sleep, and habit tracking.
+13. Test unified goals.
+14. Test weekly reviews.
+15. Verify Row Level Security.
+16. Test user data isolation.
+17. Run TypeScript checks.
+18. Run linting.
+19. Run production build.
+20. Test responsive layouts.
+21. Fix all actionable errors.
+
+Never claim a feature is working unless it has been tested.
+
+If external credentials are missing, implement a clear integration boundary and document the configuration required.
+
+---
+
+# 18. FINAL QUALITY STANDARD
+
+Progress Engine must feel like a premium personal operating system.
+
+It should help users:
+
+- Understand their finances.
+- Plan their financial future.
+- Track their investments.
+- Improve their physical routines.
+- Manage their nutrition.
+- Organize their work and studies.
+- Improve their reading and sleep habits.
+- Measure progress across different areas of life.
+- Make more informed decisions.
+
+The product should be powerful without becoming overwhelming.
+
+Prioritize simplicity, clarity, reliability, and meaningful functionality.
+
+Do not build a collection of disconnected trackers.
+
+Build one coherent system.
+
+At completion, provide:
+
+1. Summary of implemented functionality.
+2. Database schema and migrations.
+3. Project architecture.
+4. Required environment variables.
+5. Local setup instructions.
+6. Deployment instructions.
+7. Tests executed and actual results.
+8. Remaining limitations.
+9. Recommended next development steps.
+
+**Build Progress Engine as a serious international SaaS product.**
+
+# Build the life you're working toward.

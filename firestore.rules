@@ -1,0 +1,11 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default-deny all client Firestore reads and writes.
+    // Kairos Performance stores all application state in PostgreSQL via authenticated backend APIs.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Progress Engine",
+  "description": "Personal life optimization platform by Kairós Studio across Economic, Physical, and Mental pillars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
