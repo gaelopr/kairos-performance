@@ -1,4 +1,4 @@
-# Security Summary
+# Security Review & Hardening Summary
 
 This report summarizes the security review and hardening performed across the Kairos Performance application stack, API routes, billing & affiliate flows, client components, and project dependencies.
 

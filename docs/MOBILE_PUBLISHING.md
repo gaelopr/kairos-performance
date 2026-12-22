@@ -1,13 +1,13 @@
-# Progress Engine — Guía de Publicación en Google Play & App Store
+# Kairos Performance — Guía de publicación en Google Play y App Store
 
-Progress Engine ya está configurado con **PWA (`vite-plugin-pwa`)** y **Capacitor (`capacitor.config.ts`)**, listo para instalarse directamente desde el navegador en iOS/Android o empaquetarse como aplicación nativa para **Google Play Store (`.aab`)** y **Apple App Store (`.ipa`)**.
+Kairos Performance ya está configurado con **PWA (`vite-plugin-pwa`)** y **Capacitor (`capacitor.config.ts`)**, listo para instalarse directamente desde el navegador en iOS/Android o empaquetarse como aplicación nativa para **Google Play Store (`.aab`)** y **Apple App Store (`.ipa`)**.
 
 > **Nota técnica**: Este entorno de ejecución construye la aplicación web/API en Linux y no incluye Xcode (macOS) ni Android Studio SDK para firmar binarios `.ipa` / `.aab` directamente desde aquí. Por eso incluimos toda la configuración nativa lista para compilar en tu equipo o en CI/CD.
 
 ---
 
 ## Opción 1: Instalación inmediata como App Móvil (PWA)
-1. Abre la URL publicada de Progress Engine en **Chrome (Android)** o **Safari (iOS)**.
+1. Abre la URL publicada de Kairos Performance en **Chrome (Android)** o **Safari (iOS)**.
 2. Usa el botón **"Install Mobile App"** (Android/Chrome) o **"Install on iPhone"** (Safari → Compartir → Agregar a pantalla de inicio).
 3. Se ejecutará en modo `standalone` (pantalla completa sin barra de navegador), con barra inferior móvil ergonómica y soporte de caché offline.
 
